@@ -2,7 +2,7 @@
 
 **NOTE: The latest manuals and data are available at the manual and the data folders.**
 
-## Versions (2026.03.05)
+## Versions (2026.11.01)
 
 Latest GitHub branch (main) is v24.2.1
 
