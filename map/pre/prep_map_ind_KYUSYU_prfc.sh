@@ -64,7 +64,7 @@ htlist2bin $LTI1 $LST2 $MSK $COD $BIN2TI1 weight $WGT
 ############################################################
 # Draw
 ############################################################
-makecpt -T0/1000/100 -Z > $CPT
+gmt makecpt -T0/1000/100 -Z > $CPT
 htdraw $ARGTI1 $BIN1TI1 $CPT temp.eps
 htconv temp.eps $PNG1TI1 rothr
 echo $PNG1TI1

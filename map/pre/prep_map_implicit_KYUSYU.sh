@@ -66,6 +66,15 @@ LOG=temp.log
 ############################################################
 # job
 ############################################################
+if [ ! -d $DIRELVMIN ]; then  mkdir $DIRELVMIN; fi
+if [ ! -d $DIRCANORG ]; then  mkdir $DIRCANORG; fi
+if [ ! -d $DIRCANDES ]; then  mkdir $DIRCANDES; fi
+if [ ! -d $DIRCANSCO ]; then  mkdir $DIRCANSCO; fi
+if [ ! -d $DIRCANCNT ]; then  mkdir $DIRCANCNT; fi
+#
+############################################################
+# job
+############################################################
 htformat $ARGJP1 ascii3 binary ${ELVMINORG} ${ELVMINJP1}
 #
 X_EDGE=`echo $LONLAT $LONLATJP1 | awk '{print(($1-$5)*60+1)}'`
@@ -75,14 +84,6 @@ htextract $ARGJP1 $ARG ${ELVMINJP1} ${ELVMIN} $X_EDGE $Y_EDGE
 #echo "htformat $ARGHLF asciiu binary ${ELVMINORG} ${ELVMIN}"
 #exit
 # hanasaki htlinear $ARGHLF $ARG $ELVMIN $ELVMINREG
-############################################################
-# job
-############################################################
-if [ ! -d $DIRELVMIN ]; then  mkdir $DIRELVMIN; fi
-if [ ! -d $DIRCANORG ]; then  mkdir $DIRCANORG; fi
-if [ ! -d $DIRCANDES ]; then  mkdir $DIRCANDES; fi
-if [ ! -d $DIRCANSCO ]; then  mkdir $DIRCANSCO; fi
-if [ ! -d $DIRCANCNT ]; then  mkdir $DIRCANCNT; fi
 #
 prog_map_lcan2 $ARG $ELVMIN $RIVNUM $RIVARA $RIVSEQ $RIVNXL $LCANORG $XCANORG $YCANORG $CANSCO $CANCNT $MAX $OPT $LCANDES $BSNSIZ $BSNSIZTHR > $LOG
 #############################################################

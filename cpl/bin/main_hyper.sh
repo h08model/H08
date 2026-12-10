@@ -32,6 +32,7 @@ SPNRAT=0.95             # spinup threshold
 ENGBALC=1.0             # energy inbalance tolerance
 WATBALC=0.1             # water inbalance tolerance
 CNTC=1000               # maximum iteration
+OPTPARA=NO              # parallel computing option
 PROG=./main_hyper       # program
 ############################################################
 # Geographical settings (edit here if you change spatial domain/resolution.
@@ -1747,6 +1748,7 @@ r0spnerr=$SPNERR
 r0spnrat=$SPNRAT
 r0engbalc=$ENGBALC
 r0watbalc=$WATBALC
+c0optpara='$OPTPARA'
 c0lndmsk='$LNDMSK'
 c0soildepth='$SOILDEPTH'
 c0w_fieldcap='$FIELDCAP'
