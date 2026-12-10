@@ -51,7 +51,7 @@ if [ ! -d ../dat/dem_dom_ ]; then mkdir -p ../dat/dem_dom_; fi # added
 htlist2bin $LTI1 $LST $MSK $COD $BINTI1 weight $WGT > /dev/null
 #htlist2bin $L $LST $MSK $COD $BIN conserve
 htmath $LTI1 div $BINTI1 31.536 $BINTI1 
-makecpt -T0/1000/100 -Z > $CPT
+gmt makecpt -T0/1000/100 -Z > $CPT
 htdraw $ARGTI1 $BINTI1 $CPT temp.eps
 htconv temp.eps $PNGTI1 rothr
 echo $PNGTI1

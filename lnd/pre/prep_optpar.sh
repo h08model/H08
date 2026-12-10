@@ -10,7 +10,7 @@
 # settings (esit below)
 ############################################################
 S_PRJ=GSW2
-I_IDS="7 4 2 9 10 3 1 8 6 5"  # sort by catchment area order
+I_IDS="07 04 02 09 10 03 01 08 06 05"  # sort by catchment area order
 #
 R_DEFSD=1.0     # default parameter for SD
 R_DEFCD=0.003   # default parameter for CD
