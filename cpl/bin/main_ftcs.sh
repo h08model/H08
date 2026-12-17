@@ -52,6 +52,11 @@ MAP=.WFDEI              # Map
 #SUF=.ko5                # for Korean Peninsula (.ko5)
 #MAP=.SNU
 ############################################################
+# Setting for parallel computing
+############################################################
+OPTPARA=NO
+#OPTPARA=yes
+############################################################
 # Mosaic settings (Do not edit here unless you are an expert)
 ############################################################
 NOFMOS=4                # number of mosaic (sub-grid cell)
@@ -1458,6 +1463,7 @@ r0spnerr=$SPNERR
 r0spnrat=$SPNRAT
 r0engbalc=$ENGBALC
 r0watbalc=$WATBALC
+c0optpara='$OPTPARA'
 c0lndmsk='$LNDMSK'
 c0soildepth='$SOILDEPTH'
 c0w_fieldcap='$FIELDCAP'

@@ -129,6 +129,7 @@ c in (file: map of lnd)
       real              r1rgwtau(n0l)     !! tau for groundwater [dy]
       real              r1rgwrcf(n0l)     !! groundwater recharge fraction [-]
       real              r1rgwrcmax(n0l)!! maximum recharge
+      character*128     c0optpara        !! parallel computing
       character*128     c0lndmsk
       character*128     c0soildepth
       character*128     c0w_fieldcap
@@ -302,6 +303,7 @@ c namelist (lnd)
      $     i0yearmin,     i0yearmax,     i0secint,      i0ldbg,
      $     i0cntc,        i0spnflg,      r0spnerr,      r0spnrat,
      $     r0engbalc,     r0watbalc,
+     $     c0optpara,
      $     c0lndmsk,      c0soildepth,   c0w_fieldcap,  c0w_wilt,
      $     c0rgwdepth,     c0w_rgwyield,
      $     c0cg,          c0cd,
@@ -1898,6 +1900,7 @@ c
      $               n0l,
      $               i0secint,     i0ldbg,     i0cntc,     r0engbalc,
      $               r0watbalc,
+     $               c0optpara,
      $               i1lndmsk,     r1soildepth2,r1w_fieldcap,r1w_wilt,
      $               r1rgwdepth,    r1w_rgwyield,
      $               r1cg,         r1cd2,
