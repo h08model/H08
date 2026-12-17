@@ -14,8 +14,8 @@ ARG="$L $XY $L2X $L2Y $LONLAT"
 SUF=.ks1
 #
 CPT=temp.cpt
-MSK=../dat/nat_msk_/cities_2015${SUF}
-#MSK=../dat/nat_msk_/cities_A_2015${SUF}   # A
+# MSK=../dat/nat_msk_/cities_2015${SUF}
+MSK=../dat/nat_msk_/cities_A_2015${SUF}   # A
 #MSK=../dat/nat_msk_/cities_B_2015${SUF}   # B
 COD=../org/JAPAN/cities_id_2015.txt
 WGT=../dat/pop_tot_/population${SUF}
@@ -51,7 +51,7 @@ htlist2bin $L $LST2 $MSK $COD $BIN2 weight $WGT
 ############################################################
 # Draw
 ############################################################
-makecpt -T0/1000/100 -Z > $CPT
+gmt makecpt -T0/1000/100 -Z > $CPT
 htdraw $ARG $BIN1 $CPT temp.eps
 htconv temp.eps $PNG1 rothr
 echo $PNG1

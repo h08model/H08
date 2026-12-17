@@ -40,7 +40,7 @@ if [ ! -d ../dat/dem_dom_ ]; then mkdir -p ../dat/dem_dom_; fi # added
 htlist2bin $L $LST $MSK $COD $BIN weight $WGT > /dev/null
 #htlist2bin $L $LST $MSK $COD $BIN conserve
 htmath $L div $BIN 31.536 $BIN 
-makecpt -T0/1000/100 -Z > $CPT
+gmt makecpt -T0/1000/100 -Z > $CPT
 htdraw $ARG $BIN $CPT temp.eps
 htconv temp.eps $PNG rothr
 echo $PNG

@@ -51,7 +51,7 @@ if [ ! -d ../dat/frc_gwd_ ]; then mkdir -p ../dat/frc_gwd_; fi
 htlist2bin $LKS1 $INDTXT $MSK $COD $INDBIN perarea
 htlist2bin $LKS1 $DOMTXT $MSK $COD $DOMBIN perarea
 #
-makecpt -T0/1/0.1 -Z > $CPT
+gmt makecpt -T0/1/0.1 -Z > $CPT
 htdraw $ARG $INDBIN $CPT $EPS
 htconv $EPS $INDPNG rothr
 echo $INDPNG
